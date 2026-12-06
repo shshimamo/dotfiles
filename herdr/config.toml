@@ -4,9 +4,17 @@ onboarding = false
 prefix = "ctrl+k"
 next_tab = ["prefix+n", "prefix+ctrl+n"]
 previous_tab = ["prefix+p", "prefix+ctrl+p"]
+next_agent = "prefix+a"
+previous_agent = "prefix+shift+a"
 
 [ui]
 agent_panel_sort = "spaces"
+status_indicators = "symbols"
+
+[experimental]
+switch_ascii_input_source_in_prefix = true
+reveal_hidden_cursor_for_cjk_ime = true
+cjk_ime_agents = ["claude", "codex"]
 
 [[keys.command]]
 key = "prefix+f"
