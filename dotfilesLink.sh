@@ -31,3 +31,5 @@ ln -ivs $ghqroot/src/github.com/shshimamo/dotfiles/.sbx/setup-dotfiles.sh ~/.sbx
 
 mkdir -p ~/.config/herdr
 ln -ivs $ghqroot/src/github.com/shshimamo/dotfiles/herdr/config.toml ~/.config/herdr/config.toml
+mkdir -p ~/.config/herdr/plugins/config/persiyanov.reviewr
+ln -ivs $ghqroot/src/github.com/shshimamo/dotfiles/herdr/plugins/reviewr.toml ~/.config/herdr/plugins/config/persiyanov.reviewr/config.toml
